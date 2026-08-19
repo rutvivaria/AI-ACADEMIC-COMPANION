@@ -1,0 +1,169 @@
+.login-page {
+  min-height: calc(100vh - 80px);
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding-top: 45px;
+
+  background: white;
+}
+
+.login-card {
+  width: 600px;
+
+  padding: 45px 55px 30px;
+
+  box-sizing: border-box;
+
+  border-radius: 18px;
+
+  background: white;
+
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.login-card h1 {
+  margin: 0;
+
+  text-align: center;
+
+  color: #5b5ce2;
+
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.login-subtitle {
+  text-align: center;
+
+  color: #555;
+
+  font-size: 18px;
+
+  line-height: 1.35;
+
+  margin: 5px 0 35px;
+}
+
+.login-form-group {
+  margin-bottom: 18px;
+}
+
+.login-form-group label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #111;
+
+  font-size: 15px;
+}
+
+.login-form-group input {
+  width: 100%;
+
+  height: 48px;
+
+  padding: 0 16px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d8dbe5;
+
+  border-radius: 7px;
+
+  font-size: 15px;
+
+  color: #333;
+
+  outline: none;
+}
+
+.login-form-group input::placeholder {
+  color: #8b94aa;
+}
+
+.login-form-group input:focus {
+  border-color: #5b5ce2;
+}
+
+.login-card button {
+  width: 100%;
+
+  height: 47px;
+
+  margin-top: 5px;
+
+  border: none;
+
+  border-radius: 7px;
+
+  background: #4d43e8;
+
+  color: white;
+
+  font-size: 19px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.login-card button:hover {
+  background: #5b5ce2;
+}
+
+.not-registered {
+  text-align: center;
+
+  margin: 18px 0 7px;
+
+  color: #555;
+
+  font-size: 16px;
+}
+
+.register-message {
+  text-align: center;
+
+  margin: 0;
+
+  color: #555;
+
+  font-size: 15px;
+}
+
+.register-message span {
+  color: #4d43e8;
+
+  cursor: pointer;
+
+  margin-left: 5px;
+}
+
+
+.register-message a {
+  color: #4d43e8;
+  text-decoration: none;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+
+.login-error {
+  color: #d33;
+
+  text-align: center;
+
+  font-size: 14px;
+
+  margin: 8px 0;
+}
+
+.login-card button:disabled {
+  opacity: 0.7;
+
+  cursor: not-allowed;
+}

@@ -1,0 +1,35 @@
+/* .home{
+    display:flex;
+    min-height:100vh;
+}
+
+.left-section{
+    width:70%;
+    padding:40px;
+}
+
+.right-section{
+    width:30%;
+    padding:40px;
+    border-left:1px solid #ddd;
+} */
+
+.home {
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px;
+    gap: 30px;
+    min-height: calc(100vh - 80px);
+}
+
+.left-section {
+    flex: 1;
+}
+
+.right-section {
+    flex: 0 0 280px;
+    padding-left: 20px;
+    border-left: 1px solid #e5e5e5;
+}
+

@@ -1,0 +1,177 @@
+/* .chat-section{
+    margin-top:50px;
+}
+
+.chat-section h2{
+    font-size:34px;
+    margin-bottom:15px;
+}
+
+.chat-section p{
+    color:#666;
+    margin-bottom:25px;
+    line-height:1.6;
+}
+
+.chat-card{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    border:1px solid #e5e5e5;
+
+    background:#f8f8ff;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.chat-card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+}
+
+.chat-left{
+
+    display:flex;
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.chat-icon{
+
+    width:65px;
+    height:65px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#ecebff;
+
+    color:#5B5CE2;
+
+    font-size:28px;
+
+}
+
+.chat-left h3{
+
+    margin:0;
+
+    font-size:24px;
+
+}
+
+.chat-left span{
+
+    color:#666;
+
+}
+
+.arrow{
+
+    color:#5B5CE2;
+
+    font-size:24px;
+
+} */
+
+
+
+
+.chat-section {
+    margin-top: 45px;
+}
+
+.chat-section h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.username {
+    color: #5b5ce2;
+}
+
+.chat-section p {
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.chat-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 22px 25px;
+
+    border-radius: 18px;
+
+    border: 1px solid #e5e5e5;
+
+    background: #f8f8ff;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.chat-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.chat-left {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+}
+
+.chat-icon {
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #ecebff;
+
+    color: #5b5ce2;
+
+    font-size: 26px;
+}
+
+.chat-left h3 {
+    margin: 0 0 5px;
+
+    font-size: 23px;
+}
+
+.chat-left span {
+    color: #666;
+    font-size: 15px;
+}
+
+.arrow {
+    color: #5b5ce2;
+    font-size: 22px;
+}

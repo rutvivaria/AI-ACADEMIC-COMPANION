@@ -175,7 +175,7 @@
 
   padding: 25px 28px;
 
-  min-height: 145px;
+  min-height: auto;
 
   box-sizing: border-box;
 }
@@ -252,7 +252,7 @@
   color: white;
 }
 
-.clickable-card {
+/* .clickable-card {
   cursor: pointer;
   transition: 0.2s ease;
 }
@@ -260,4 +260,225 @@
 .clickable-card:hover {
   box-shadow: 0 4px 15px rgba(91, 92, 226, 0.12);
   transform: translateY(-2px);
+} */
+
+.account-link {
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.account-link:hover {
+  color: #5b5ce2;
+}
+
+.account-link span {
+  margin-left: 5px;
+  font-size: 21px;
+}
+
+/* ============================= */
+/* ACCOUNT SECTION HEADER */
+/* ============================= */
+
+.account-section-header {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin-bottom: 18px;
+
+}
+
+
+.account-link {
+
+  margin: 0 !important;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+
+}
+
+
+.account-link:hover {
+
+  color: #5b5ce2;
+
+}
+
+
+.account-link span {
+
+  margin-left: 5px;
+
+  font-size: 20px;
+
+}
+
+
+/* ============================= */
+/* VIEW MORE */
+/* ============================= */
+
+.view-more-button {
+
+  border: none;
+
+  background: none;
+
+  color: #5b5ce2;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  padding: 0;
+
+}
+
+
+.view-more-button:hover {
+
+  text-decoration: underline;
+
+}
+
+
+/* ============================= */
+/* PREVIEW LIST */
+/* ============================= */
+
+.account-preview-list {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+
+}
+
+
+/* ============================= */
+/* PREVIEW ITEM */
+/* ============================= */
+
+.account-preview-item {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 11px 13px;
+
+  border: 1px solid #e1e3eb;
+
+  border-radius: 9px;
+
+  background: #fafaff;
+
+}
+
+
+/* ============================= */
+/* PREVIEW ICON */
+/* ============================= */
+
+.account-preview-icon {
+
+  width: 35px;
+
+  height: 35px;
+
+  border-radius: 8px;
+
+  background: #eeecff;
+
+  color: #5b5ce2;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-shrink: 0;
+
+}
+
+
+.account-preview-icon svg {
+
+  font-size: 16px;
+
+}
+
+
+/* ============================= */
+/* PREVIEW CONTENT */
+/* ============================= */
+
+.account-preview-content {
+
+  min-width: 0;
+
+}
+
+
+.account-preview-content h3 {
+
+  margin: 0 0 3px;
+
+  color: #374151;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+
+}
+
+
+.account-preview-content p {
+
+  margin: 0;
+
+  color: #888;
+
+  font-size: 11px;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+
+}
+
+
+/* ============================= */
+/* EMPTY */
+/* ============================= */
+
+.account-empty {
+
+  margin: 5px 0;
+
+  color: #999;
+
+  font-size: 13px;
+
 }

@@ -1,0 +1,247 @@
+.my-files-page {
+
+  min-height: calc(100vh - 80px);
+
+  background: white;
+
+  padding: 45px 8% 60px;
+
+  box-sizing: border-box;
+
+}
+
+
+.my-files-container {
+
+  max-width: 1050px;
+
+  margin: 0 auto;
+
+}
+
+
+/* HEADER */
+
+.my-files-header {
+
+  margin-bottom: 30px;
+
+}
+
+
+.my-files-header h1 {
+
+  margin: 0 0 8px;
+
+  color: #374151;
+
+  font-size: 30px;
+
+  font-weight: 600;
+
+}
+
+
+.my-files-header p {
+
+  margin: 0;
+
+  color: #777;
+
+  font-size: 15px;
+
+}
+
+
+/* MAIN CARD */
+
+.my-files-card {
+
+  padding: 25px;
+
+  background: white;
+
+  border: 1px solid #e1e3eb;
+
+  border-radius: 14px;
+
+  box-shadow:
+    0 4px 18px rgba(91, 92, 226, 0.06);
+
+}
+
+
+/* FILE LIST */
+
+.my-files-list {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+}
+
+
+/* FILE */
+
+.my-file-item {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 15px 18px;
+
+  border: 1px solid #e1e3eb;
+
+  border-radius: 10px;
+
+  background: #fafaff;
+
+  transition: 0.2s ease;
+
+}
+
+
+.my-file-item:hover {
+
+  border-color: #5b5ce2;
+
+  background: #f8f7ff;
+
+  transform: translateY(-1px);
+
+}
+
+
+/* ICON */
+
+.my-file-icon {
+
+  width: 42px;
+
+  height: 42px;
+
+  border-radius: 9px;
+
+  background: #eeecff;
+
+  color: #5b5ce2;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-shrink: 0;
+
+}
+
+
+.my-file-icon svg {
+
+  font-size: 19px;
+
+}
+
+
+/* DETAILS */
+
+.my-file-details {
+
+  min-width: 0;
+
+}
+
+
+.my-file-details h3 {
+
+  margin: 0 0 4px;
+
+  color: #374151;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+
+}
+
+
+.my-file-details p {
+
+  margin: 0;
+
+  color: #888;
+
+  font-size: 12px;
+
+}
+
+
+/* EMPTY */
+
+.my-files-empty {
+
+  min-height: 180px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: #999;
+
+}
+
+
+.my-files-empty svg {
+
+  color: #b9b7ef;
+
+  font-size: 35px;
+
+  margin-bottom: 12px;
+
+}
+
+
+.my-files-empty p {
+
+  margin: 0;
+
+  font-size: 14px;
+
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+  .my-files-page {
+
+    padding: 30px 5% 45px;
+
+  }
+
+  .my-files-card {
+
+    padding: 18px;
+
+  }
+
+}

@@ -37,3 +37,25 @@ def upload_file(user_id: str, file: UploadFile):
 
     # Return inserted file ID
     return str(result.inserted_id)
+
+def get_user_files(user_id: str):
+
+    files = files_collection.find(
+        {"user_id": ObjectId(user_id)}
+    ).sort(
+        "upload_date",
+        -1
+    )
+
+    result = []
+
+    for file in files:
+
+        result.append({
+            "file_id": str(file["_id"]),
+            "name": file["name"],
+            "file_size": file["file_size"],
+            "upload_date": file["upload_date"]
+        })
+
+    return result

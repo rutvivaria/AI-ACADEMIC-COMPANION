@@ -1,0 +1,330 @@
+/* .activities-page {
+  min-height: calc(100vh - 80px);
+  background: white;
+  padding: 45px 8% 60px;
+  box-sizing: border-box;
+}
+
+.activities-container {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.activities-container h1 {
+  margin-bottom: 30px;
+}
+
+.activities-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.activity-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 20px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+}
+
+.activity-card-icon {
+  font-size: 20px;
+}
+
+.activity-card-content h2 {
+  margin: 0 0 5px;
+  font-size: 17px;
+}
+
+.activity-card-content p {
+  margin: 0 0 5px;
+}
+
+.activity-card-content span {
+  font-size: 13px;
+} */
+
+/* ============================= */
+/* PAGE */
+/* ============================= */
+
+.activities-page {
+
+  min-height: calc(100vh - 80px);
+
+  background: white;
+
+  padding: 40px 8% 60px;
+
+  box-sizing: border-box;
+
+}
+
+
+/* ============================= */
+/* MAIN CONTAINER */
+/* ============================= */
+
+.activities-container {
+
+  max-width: 1100px;
+
+  margin: 0 auto;
+
+}
+
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+.activities-header {
+
+  text-align: center;
+
+  margin-bottom: 35px;
+
+}
+
+
+.activities-header h1 {
+
+  margin: 0 0 10px;
+
+  color: #374151;
+
+  font-size: 32px;
+
+  font-weight: 600;
+
+}
+
+
+.activities-header p {
+
+  margin: 0;
+
+  color: #666;
+
+  font-size: 17px;
+
+  line-height: 1.6;
+
+}
+
+
+/* ============================= */
+/* ACTIVITIES CARD */
+/* ============================= */
+
+.activities-card {
+
+  width: 100%;
+
+  padding: 28px;
+
+  box-sizing: border-box;
+
+  background: white;
+
+  border: 1px solid #e1e3eb;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 4px 18px rgba(91, 92, 226, 0.06);
+
+}
+
+
+/* ============================= */
+/* ACTIVITY LIST */
+/* ============================= */
+
+.activities-list {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+}
+
+
+/* ============================= */
+/* ACTIVITY ITEM */
+/* ============================= */
+
+.activity-card {
+
+  width: 100%;
+
+  min-height: 70px;
+
+  padding: 12px 18px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #e1e3eb;
+
+  border-radius: 10px;
+
+  background: #fafaff;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  transition: all 0.2s ease;
+
+}
+
+
+.activity-card:hover {
+
+  border-color: #5b5ce2;
+
+  background: #f8f7ff;
+
+  transform: translateY(-1px);
+
+}
+
+
+/* ============================= */
+/* ICON */
+/* ============================= */
+
+.activity-card-icon {
+
+  width: 42px;
+
+  height: 42px;
+
+  border-radius: 9px;
+
+  background: #eeecff;
+
+  color: #5b5ce2;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-shrink: 0;
+
+}
+
+
+.activity-card-icon svg {
+
+  font-size: 19px;
+
+}
+
+
+/* ============================= */
+/* CONTENT */
+/* ============================= */
+
+.activity-card-content {
+
+  min-width: 0;
+
+}
+
+
+.activity-card-content h2 {
+
+  margin: 0 0 4px;
+
+  color: #374151;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+}
+
+
+.activity-card-content p {
+
+  margin: 0 0 4px;
+
+  color: #777;
+
+  font-size: 13px;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+
+}
+
+
+.activity-card-content span {
+
+  color: #888;
+
+  font-size: 11px;
+
+}
+
+
+/* ============================= */
+/* EMPTY STATE */
+/* ============================= */
+
+.activities-empty {
+
+  min-height: 150px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: #999;
+
+  font-size: 14px;
+
+}
+
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 700px) {
+
+  .activities-page {
+
+    padding: 30px 5% 45px;
+
+  }
+
+
+  .activities-card {
+
+    padding: 18px;
+
+  }
+
+
+  .activities-header h1 {
+
+    font-size: 28px;
+
+  }
+
+}

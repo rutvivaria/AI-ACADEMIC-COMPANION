@@ -47,7 +47,7 @@
 import "./ChatCard.css";
 import { FaComments, FaArrowRight } from "react-icons/fa";
 
-function ChatCard({ username = "Rutvi" }) {
+function ChatCard({ username = "Student" }) {
   return (
     <section className="chat-section">
 

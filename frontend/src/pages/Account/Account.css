@@ -73,14 +73,14 @@
 /* USER DETAILS */
 
 .user-details-card {
+  background: white;
   border: 1px solid #e1e3eb;
-
-  border-radius: 14px;
-
-  padding: 25px 20px;
-
-  box-sizing: border-box;
+  border-radius: 16px;
+  padding: 30px 25px;
+  height: fit-content;
+  align-self: start;
 }
+
 
 
 /* PROFILE ICON */
@@ -481,4 +481,49 @@
 
   font-size: 13px;
 
+}
+
+.analyze-report {
+  margin-top: 25px;
+}
+
+.analyze-report button {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #5b5ce2;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.analyze-report button:hover {
+  background: #4b4ccf;
+}
+
+.analyze-report-card {
+  background: white;
+  border: 1px solid #e1e3eb;
+  border-radius: 12px;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.analyze-report-card button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #5b5ce2;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.analyze-report-card button:hover {
+  background: #4b4ccf;
 }

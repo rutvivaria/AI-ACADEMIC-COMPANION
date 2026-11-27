@@ -19,6 +19,9 @@ import ImportantTopics from "./pages/ImportantTopics/ImportantTopics";
 import StudyPlanner from "./pages/StudyPlanner/StudyPlanner";
 import Activities from "./pages/Activities/Activities";
 import MyFiles from "./pages/MyFiles/MyFiles";
+import Chat from "./pages/Chat/Chat";
+import StudyReport from "./pages/StudyReport/StudyReport";
+
 
 function App() {
   return (
@@ -60,6 +63,10 @@ function App() {
 />
 
 <Route path="/activities" element={<Activities />} />
+
+<Route path="/chat" element={<Chat />} />
+
+<Route path="/study-report" element={<StudyReport />} />
 
 
       </Routes>

@@ -56,7 +56,7 @@
 
 
 
-.about-card {
+/* .about-card {
     padding: 25px;
 
     border-radius: 20px;
@@ -109,4 +109,59 @@
     color: #5b5ce2;
 
     font-size: 18px;
+} */
+
+.about-card {
+    padding: 25px;
+    border-radius: 20px;
+    background: #f8f7ff;
+    box-shadow: 0 4px 15px rgba(91, 92, 226, 0.08);
+}
+
+.about-card h2 {
+    margin: 0 0 7px;
+    font-size: 23px;
+    color: #5b5ce2;
+}
+
+.about-subtitle {
+    margin: 0 0 22px;
+    font-size: 14px;
+    color: #777;
+}
+
+.toolkit-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 19px;
+}
+
+.toolkit-item:last-child {
+    margin-bottom: 0;
+}
+
+.toolkit-icon {
+    min-width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eeecff;
+    color: #5b5ce2;
+    font-size: 18px;
+}
+
+.toolkit-item h3 {
+    margin: 0 0 4px;
+    font-size: 15px;
+    color: #333;
+}
+
+.toolkit-item p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #666;
 }

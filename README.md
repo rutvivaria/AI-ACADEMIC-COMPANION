@@ -38,19 +38,19 @@ git clone https://github.com/rutvivaria/AI-ACADEMIC-COMPANION.git
 
 2. Backend Setup
 
-cd backend
-python -m venv venv
-venv\Scripts\activate
-pip install -r requirements.txt
-python -m uvicorn app.main:app --reload
+- cd backend
+- python -m venv venv
+- venv\Scripts\activate
+- pip install -r requirements.txt
+- python -m uvicorn app.main:app --reload
 
 3. Frontend Setup
 
 Open another terminal:
 
-cd frontend
-npm install
-npm run dev
+- cd frontend
+- npm install
+- npm run dev
 
 Note: Configure the required environment variables (MongoDB connection string and Gemini API key) in the backend .env file before running the application.
 
